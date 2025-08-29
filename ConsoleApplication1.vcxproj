@@ -127,21 +127,29 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="APP.cpp" />
     <ClCompile Include="Book.cpp" />
     <ClCompile Include="ConsoleApplication1.cpp" />
     <ClCompile Include="Course.cpp" />
     <ClCompile Include="Enrollment.cpp" />
     <ClCompile Include="Lista.cpp" />
+    <ClCompile Include="ManagerCourse.cpp" />
+    <ClCompile Include="ManagerEnrollment.cpp" />
+    <ClCompile Include="ManagerIDCARDS.cpp" />
     <ClCompile Include="ManagerStudent.cpp" />
     <ClCompile Include="Node.cpp" />
     <ClCompile Include="student.cpp" />
     <ClCompile Include="Student_ID_CARD.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="APP.h" />
     <ClInclude Include="Book.h" />
     <ClInclude Include="Course.h" />
     <ClInclude Include="Enrollment.h" />
     <ClInclude Include="Lista.h" />
+    <ClInclude Include="ManagerCourse.h" />
+    <ClInclude Include="ManagerEnrollment.h" />
+    <ClInclude Include="ManagerIDCARDS.h" />
     <ClInclude Include="ManagerStudent.h" />
     <ClInclude Include="Node.h" />
     <ClInclude Include="Student.h" />
