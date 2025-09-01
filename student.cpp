@@ -62,4 +62,6 @@ void Student::afisare() {
 	cout << "varsta: " << age << endl;
 
 }
-
+char* Student::getParola() {
+	return parola;
+}

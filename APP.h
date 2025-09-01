@@ -3,6 +3,7 @@
 #include"ManagerEnrollment.h"
 #include"ManagerStudent.h"
 #include"ManagerIDCARDS.h"
+#include"StudentLogin.h"
 class APP
 {
 private:
@@ -10,11 +11,14 @@ private:
 	ManagerCourse managerCourse;
 	ManagerEnrollment managerEnroll;
 	ManagerIDCARDS managerCards;
+	StudentLogin* login = NULL;
 
 
 public:
 	void meniu();
 	void dateStud();
+	void loginStudent();
+
 
 };
 

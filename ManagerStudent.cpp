@@ -21,6 +21,9 @@ void ManagerStudent::afisareStudent() {
 
 
 }
+Lista<Student>* ManagerStudent::getStudenti() {
+	return studenti;
+}
 
 
 

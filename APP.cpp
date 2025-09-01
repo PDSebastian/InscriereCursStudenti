@@ -41,7 +41,7 @@ void APP::meniu() {
         cout << "4. Afisare inscrieri" << endl;
         cout << "5. Cel mai popular curs" << endl;
         cout << "6. Cel mai putin popular curs  " << endl;
-
+        cout << "7. Logare student " << endl;
   
         cin >> opt;
 
@@ -69,9 +69,32 @@ void APP::meniu() {
 
         case 6:
             managerCourse.celMaiPutinPopularCurs(managerEnroll);
+            break;
 
-    
+        case 7:
+
+
+            int id;
+            string username;
+            string password;
+            cout << "Username: " << endl;
+            cin >> username;
+            cout << "Password: " << endl;
+            cin >> password;
+            cout << "ID: " << endl;
+            cin >> id;
+
+            StudentLogin login(username, password, id);
+
+            if (login.login(managerStud)) {
+                cout << "studentul s-a logat " << endl;
+            }
+            else {
+                cout << "studentul nu s-a logat " << endl;
+            }
+            break;
         }
+        
         
     }
 

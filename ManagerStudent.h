@@ -16,6 +16,7 @@ public:
 	ManagerStudent();
 	~ManagerStudent();
 	void addStudent(Student s);
+	Lista<Student> *getStudenti();
 	void afisareStudent();
 	void inscriereStudentiCurs(int student_id, int course_id);
 

@@ -25,6 +25,7 @@ public:
 	char* getFistName();
 	char* getLastName();
 	char* getEmail();
+	char* getParola();
 	int getAge();
 	void afisare();
 	int getId();
